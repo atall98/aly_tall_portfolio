@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Portfolio — Aly Tall
 
 Portfolio professionnel en une seule page, réalisé avec HTML, CSS et JavaScript natifs.
@@ -23,6 +22,8 @@ Vérifier et compléter :
 - Le lien GitHub dans la section Contact (`index.html`).
 - Les descriptions des projets et leur état d'avancement.
 - Ajouter éventuellement des captures d'écran réelles dans `assets/`.
+- Le CV est disponible dans `assets/cv.pdf` et le bouton de la page d'accueil permet de le télécharger.
+- Le profil GitHub du portfolio est configuré sur `https://github.com/atall98`.
 - Ajouter un CV PDF si souhaité, puis créer un lien vers ce fichier.
 
 Le formulaire de contact ouvre le logiciel de messagerie du visiteur avec un email prérempli. Il ne stocke ni n'envoie les messages depuis un serveur.
@@ -37,6 +38,3 @@ Le formulaire de contact ouvre le logiciel de messagerie du visiteur avec un ema
 
 ## Technologies
 HTML5 · CSS3 · JavaScript · Git · GitHub Pages
-=======
-# aly_tall_portfolio
->>>>>>> 172320fdc0d8eae35e075e54798d4801e7f5c070
