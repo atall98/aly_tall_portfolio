@@ -1,6 +1,6 @@
 # Portfolio — Aly Tall
 
-Portfolio professionnel en une seule page, réalisé avec HTML, CSS et JavaScript natifs.
+Portfolio professionnel bilingue en une seule page, réalisé avec HTML, CSS et JavaScript natifs.
 
 ## Aperçu des sections
 - Accueil
@@ -23,6 +23,7 @@ Vérifier et compléter :
 - Les descriptions des projets et leur état d'avancement.
 - Ajouter éventuellement des captures d'écran réelles dans `assets/`.
 - Le CV est disponible dans `assets/cv.pdf` et le bouton de la page d'accueil permet de le télécharger.
+- La version anglaise est disponible dans `index-en.html`, avec son CV PDF dans `assets/cv-en.pdf`.
 - Le profil GitHub du portfolio est configuré sur `https://github.com/atall98`.
 - Ajouter un CV PDF si souhaité, puis créer un lien vers ce fichier.
 
