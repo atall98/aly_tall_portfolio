@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Portfolio — Aly Tall
 
 Portfolio professionnel en une seule page, réalisé avec HTML, CSS et JavaScript natifs.
@@ -36,3 +37,6 @@ Le formulaire de contact ouvre le logiciel de messagerie du visiteur avec un ema
 
 ## Technologies
 HTML5 · CSS3 · JavaScript · Git · GitHub Pages
+=======
+# aly_tall_portfolio
+>>>>>>> 172320fdc0d8eae35e075e54798d4801e7f5c070
